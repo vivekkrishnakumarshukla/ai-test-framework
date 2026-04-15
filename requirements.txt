@@ -1,0 +1,8 @@
+langchain
+langgraph
+faiss-cpu
+openai
+tiktoken
+beautifulsoup4
+tree_sitter
+playwright
